@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wook Studio · 욱스튜디오</title>
+<meta name="description" content="욱스튜디오(Wook Studio)는 모바일 게임을 만드는 인디 게임 개발사입니다. 대표작: 지구점령 1일차">
+<!-- SEARCH_CONSOLE_TAG -->
+<link rel="icon" href="img/favicon.png">
+<style>
+  :root { --ink:#1d1b2e; --sub:#5b5872; --bg:#f6f4ff; --card:#fff; --accent:#5b3df5; --line:#e4e0f5; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  header, main, footer { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { display:flex; align-items:center; justify-content:space-between; padding-top:28px; padding-bottom:12px; }
+  .brand { font-weight:800; font-size:22px; letter-spacing:-0.01em; }
+  .brand small { display:block; font-weight:500; font-size:13px; color:var(--sub); }
+  nav a { color:var(--sub); text-decoration:none; margin-left:18px; font-size:15px; }
+  nav a:hover { color:var(--accent); }
+  .hero { margin-top:24px; border-radius:18px; overflow:hidden; background:#000; }
+  .hero img { display:block; width:100%; height:auto; }
+  section { margin-top:48px; }
+  h2 { font-size:22px; margin:0 0 14px; }
+  .game { display:grid; grid-template-columns: 1fr; gap:24px; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:24px; }
+  .game .logo { width:min(320px, 80%); height:auto; }
+  .tag { display:inline-block; background:#ece7ff; color:var(--accent); font-weight:700; font-size:13px; padding:4px 10px; border-radius:999px; }
+  .shots { display:grid; grid-template-columns: repeat(3, 1fr); gap:12px; }
+  .shots img { width:100%; height:auto; border-radius:12px; border:1px solid var(--line); }
+  ul.points { padding-left:20px; margin:8px 0 0; }
+  .contact { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:24px; }
+  .contact a { color:var(--accent); font-weight:700; text-decoration:none; }
+  footer { margin-top:56px; padding-top:20px; padding-bottom:40px; border-top:1px solid var(--line); color:var(--sub); font-size:13px; }
+  footer a { color:var(--sub); }
+  @media (min-width:760px) { .game { grid-template-columns: 1fr 1.1fr; align-items:center; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Wook Studio<small>욱스튜디오 · 인디 게임 개발사</small></div>
+  <nav><a href="#games">게임</a><a href="#contact">문의</a></nav>
+</header>
+
+<main>
+  <div class="hero"><img src="img/feature.webp" alt="지구점령 1일차 대표 그림" width="1024" height="500"></div>
+
+  <section>
+    <h2>우리는</h2>
+    <p>욱스튜디오(Wook Studio)는 서울에서 모바일 게임을 만드는 2인 인디 게임 개발사입니다. 개발과 그림을 둘이 나눠 맡아, 짧게 즐기고 오래 모으는 게임을 만듭니다.</p>
+    <p lang="en" style="color:var(--sub)">Wook Studio is a two-person indie game studio in Seoul, Korea, making casual mobile games.</p>
+  </section>
+
+  <section id="games">
+    <h2>게임</h2>
+    <div class="game">
+      <div>
+        <img class="logo" src="img/logo.webp" alt="지구점령 1일차" width="600" height="256">
+        <p><span class="tag">곧 출시 · Google Play</span></p>
+        <p><b>지구점령 1일차</b> (Earth Takeover Day 1)<br>외계인을 소환하고 합쳐서 지구 도시를 하나씩 점령하는 합성 · 랜덤 디펜스 게임입니다.</p>
+        <ul class="points">
+          <li>같은 외계인 둘을 합치면 더 강하게 진화</li>
+          <li>지구본 위 도시마다 다른 규칙</li>
+          <li>배치 모양으로 완성하는 미스터리 서클</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <img src="img/shot_legend.webp" alt="전설 외계인 진화 장면" width="432" height="768" loading="lazy">
+        <img src="img/shot_globe.webp" alt="지구본 도시 점령 장면" width="432" height="768" loading="lazy">
+        <img src="img/shot_boss.webp" alt="보스전 장면" width="432" height="768" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>문의</h2>
+    <div class="contact">
+      <p>게임 문의 · 제휴 · 보도: <a href="mailto:wookstudio.games@gmail.com">wookstudio.games@gmail.com</a></p>
+      <p>개인정보처리방침: <a href="https://sites.google.com/view/earth-takeover-policy" rel="noopener">지구점령 1일차 개인정보처리방침</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>상호 욱스튜디오 (Wook Studio) · 대한민국 서울</p>
+  <p>© 2026 Wook Studio. All rights reserved.</p>
+</footer>
+</body>
+</html>

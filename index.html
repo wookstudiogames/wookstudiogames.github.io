@@ -30,6 +30,13 @@
   ul.points { padding-left:20px; margin:8px 0 0; }
   .contact { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:24px; }
   .contact a { color:var(--accent); font-weight:700; text-decoration:none; }
+  h3 { font-size:17px; margin:22px 0 8px; }
+  .contact h3:first-child { margin-top:0; }
+  .tbl { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { border-bottom:1px solid var(--line); padding:8px 6px; text-align:left; vertical-align:top; word-break:keep-all; }
+  td:nth-child(2), td:nth-child(3) { min-width:64px; }
+  .date { color:var(--sub); font-size:13px; }
   footer { margin-top:56px; padding-top:20px; padding-bottom:40px; border-top:1px solid var(--line); color:var(--sub); font-size:13px; }
   footer a { color:var(--sub); }
   @media (min-width:760px) { .game { grid-template-columns: 1fr 1.1fr; align-items:center; } }
@@ -38,7 +45,7 @@
 <body>
 <header>
   <div class="brand">Wook Studio<small>욱스튜디오 · 인디 게임 개발사</small></div>
-  <nav><a href="#games">게임</a><a href="#contact">문의</a></nav>
+  <nav><a href="#games">게임</a><a href="#odds">확률 안내</a><a href="#contact">문의</a></nav>
 </header>
 
 <main>
@@ -62,12 +69,48 @@
           <li>지구본 위 도시마다 다른 규칙</li>
           <li>배치 모양으로 완성하는 미스터리 서클</li>
         </ul>
+        <p style="color:var(--sub);font-size:14px">확률형 아이템 포함 · <a href="#odds" style="color:var(--accent)">확률 보기</a></p>
       </div>
       <div class="shots">
         <img src="img/shot_legend.webp" alt="전설 외계인 진화 장면" width="432" height="768" loading="lazy">
         <img src="img/shot_globe.webp" alt="지구본 도시 점령 장면" width="432" height="768" loading="lazy">
         <img src="img/shot_boss.webp" alt="보스전 장면" width="432" height="768" loading="lazy">
       </div>
+    </div>
+  </section>
+
+  <section id="odds">
+    <h2>지구점령 1일차 확률형 아이템 안내</h2>
+    <div class="contact">
+      <h3>보급선 (1장)</h3>
+      <div class="tbl"><table>
+        <tr><th scope="col">등급</th><th scope="col">등급 확률</th><th scope="col">한 종마다</th><th scope="col">나오는 외계인</th><th scope="col">이미 있으면</th></tr>
+        <tr><th scope="row">일반</th><td>61.6%</td><td>10.27%</td><td>꿈틀이, 수정 딱정벌레, 제트 해파리, 여우 정비공, 뇌 연구원, 바이저 정찰병</td><td>조각 10개</td></tr>
+        <tr><th scope="row">희귀</th><td>28%</td><td>3.111%</td><td>응원 단장, 가스 주머니, 망원 눈알, 수정 채집꾼, 보석 두더지, 독침 벌, 그림자 고양이, 주사위 게, 역병 버섯</td><td>조각 6개</td></tr>
+        <tr><th scope="row">영웅</th><td>8%</td><td>1.333%</td><td>서리 달팽이, 사냥꾼 갑충, 세눈 젤리 현자, 프리즘 나비, 드릴 로봇, 블랙홀 먹보</td><td>조각 10개</td></tr>
+        <tr><th scope="row">전설</th><td>2%</td><td>0.4%</td><td>번개 촉수, 그림자 낫, 수정 거인, 땅울림 지렁이, 꼬마 UFO 모함</td><td>조각 15개</td></tr>
+        <tr><th scope="row">신화</th><td>0.4%</td><td>0.1333%</td><td>제로스, 벨라크스, 그라우드</td><td>조각 20개</td></tr>
+      </table></div>
+      <p>같은 등급 안에서는 모두 같은 확률이에요. 도시 상징 외계인은 한 번 얻은 뒤부터 같은 등급에 섞여 나와요. 등급 확률은 그대로이고, 한 종마다 확률은 등급 확률을 그 등급에서 나올 수 있는 외계인 수로 나눈 값이 돼요.</p>
+      <h3>10장 뽑기: 앞의 9장이 모두 일반이면 10번째 장</h3>
+      <div class="tbl"><table>
+        <tr><th scope="col">등급</th><th scope="col">등급 확률</th><th scope="col">한 종마다</th></tr>
+        <tr><th scope="row">희귀</th><td>72.92%</td><td>8.102%</td></tr>
+        <tr><th scope="row">영웅</th><td>20.83%</td><td>3.472%</td></tr>
+        <tr><th scope="row">전설</th><td>5.208%</td><td>1.042%</td></tr>
+        <tr><th scope="row">신화</th><td>1.042%</td><td>0.3472%</td></tr>
+      </table></div>
+      <h3>전설 보장</h3>
+      <p>49장 동안 전설과 신화가 하나도 안 나오면 50번째 장은 전설이 100% 나와요 (한 종마다 20%). 전설이나 신화가 나오면 처음부터 다시 세요.</p>
+      <h3>외계인이 무작위로 나오는 상품</h3>
+      <div class="tbl"><table>
+        <tr><th scope="col">상품</th><th scope="col">나오는 외계인</th><th scope="col">확률</th></tr>
+        <tr><th scope="row">침공 스타터 팩</th><td>아직 없는 희귀 · 영웅 외계인 중 1마리</td><td>1 ÷ 아직 없는 수 (처음이면 15종, 6.667%씩)</td></tr>
+        <tr><th scope="row">뉴비 전설 패키지, 전설 외계인 패키지, 깜짝 할인 전설 외계인</th><td>아직 없는 전설 중 1마리: 번개 촉수, 그림자 낫, 수정 거인, 땅울림 지렁이, 꼬마 UFO 모함</td><td>1 ÷ 아직 없는 수 (처음이면 20%씩). 모두 있으면 그중 하나의 조각 30개, 20%씩</td></tr>
+        <tr><th scope="row">도시 상징 패키지</th><td>아직 없는 도시 상징 전설 중 1마리: 우주 호랑이, 온천 원숭이, 부메랑 캥거루, 웃는 아홀로틀, 수정 코끼리</td><td>1 ÷ 아직 없는 수 (처음이면 20%씩). 모두 있으면 그중 하나의 조각 30개, 20%씩</td></tr>
+      </table></div>
+      <p>게임 안에서는 보급선과 상점의 "확률 보기"에서 볼 수 있어요. 확률이 바뀌면 바뀌기 전에 이 페이지와 게임 안에 먼저 알려요.</p>
+      <p class="date">2026년 12월 25일 기준</p>
     </div>
   </section>
 
